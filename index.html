@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Career Path Predictor</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background-color: #f4f4f4; }
+        .container { max-width: 600px; margin: auto; padding: 20px; border: 1px solid #ccc; border-radius: 8px; background-color: #fff; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); }
+        h1 { text-align: center; color: #333; }
+        label, input { display: block; margin-bottom: 10px; }
+        input[type="text"], input[type="number"] { width: 100%; padding: 8px; box-sizing: border-box; border: 1px solid #ccc; border-radius: 4px; }
+        input[type="submit"] { background-color: #af4c4cff; color: white; padding: 10px 15px; border: none; border-radius: 4px; cursor: pointer; font-size: 16px; }
+        input[type="submit"]:hover { background-color: #310af3ff; }
+        .error-message { color: red; text-align: center; margin-bottom: 15px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Predict Your Career Path</h1>
+        
+        {% if error_message %}
+            <p class="error-message">{{ error_message }}</p>
+        {% endif %}
+
+        <form action="/predict" method="post">
+            <label for="Field">Field:</label>
+            <input type="text" id="Field" name="Field" required>
+            
+            <label for="GPA">GPA:</label>
+            <input type="number" step="0.01" id="GPA" name="GPA" required>
+
+            <label for="Extracurricular_Activities">Extracurricular Activities:</label>
+            <input type="number" id="Extracurricular_Activities" name="Extracurricular_Activities" required>
+
+            <label for="Internships">Internships:</label>
+            <input type="number" id="Internships" name="Internships" required>
+
+            <label for="Projects">Projects:</label>
+            <input type="number" id="Projects" name="Projects" required>
+
+            <label for="Leadership_Positions">Leadership Positions:</label>
+            <input type="number" id="Leadership_Positions" name="Leadership_Positions" required>
+
+            <label for="Field_Specific_Courses">Field-Specific Courses:</label>
+            <input type="number" id="Field_Specific_Courses" name="Field_Specific_Courses" required>
+
+            <label for="Research_Experience">Research Experience:</label>
+            <input type="number" id="Research_Experience" name="Research_Experience" required>
+
+            <label for="Industry_Certifications">Industry Certifications:</label>
+            <input type="number" id="Industry_Certifications" name="Industry_Certifications" required>
+
+            <label for="Coding_Skills">Coding Skills:</label>
+            <input type="number" id="Coding_Skills" name="Coding_Skills" required>
+
+            <label for="Communication_Skills">Communication Skills:</label>
+            <input type="number" id="Communication_Skills" name="Communication_Skills" required>
+
+            <label for="Problem_Solving_Skills">Problem-Solving Skills:</label>
+            <input type="number" id="Problem_Solving_Skills" name="Problem_Solving_Skills" required>
+
+            <label for="Teamwork_Skills">Teamwork Skills:</label>
+            <input type="number" id="Teamwork_Skills" name="Teamwork_Skills" required>
+
+            <label for="Analytical_Skills">Analytical Skills:</label>
+            <input type="number" id="Analytical_Skills" name="Analytical_Skills" required>
+
+            <label for="Presentation_Skills">Presentation Skills:</label>
+            <input type="number" id="Presentation_Skills" name="Presentation_Skills" required>
+
+            <label for="Networking_Skills">Networking Skills:</label>
+            <input type="number" id="Networking_Skills" name="Networking_Skills" required>
+            
+            <input type="submit" value="Predict Career Path">
+        </form>
+    </div>
+</body>
+</html>
